@@ -6,6 +6,13 @@ Software and systems engineer based in Cape Town, South Africa. Founder of [Hard
 
 Since 2016, I’ve built and maintained custom software for real operational problems, including business systems, data migrations, integrations and workflow automation.
 
+## A look at the tools
+
+| Cloudify | Radio Galaxy Explorer |
+| --- | --- |
+| [<img src="https://raw.githubusercontent.com/HARDCODE-Studios/cloudy/main/docs/screenshots/cloudify-desktop.png" alt="Cloudify field guide interface" width="360">](https://github.com/HARDCODE-Studios/cloudy) | [<img src="https://raw.githubusercontent.com/HARDCODE-Studios/radio-galaxy-explorer/main/docs/screenshots/radio-galaxy-explorer.jpg" alt="Radio Galaxy Explorer survey comparison" width="360">](https://github.com/HARDCODE-Studios/radio-galaxy-explorer) |
+| [Live cloud guide](https://cloudy-with-a-chance-of-details.hardcode-studios.com/) | [Live astronomy explorer](https://www.hardcode-studios.com/sol-earth-dashboard/radio-galaxy-explorer.php) |
+
 ## Open-source tools
 
 | Project | What it does |
