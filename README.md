@@ -1,25 +1,33 @@
 # Jason Mc Mahon
 
-I’m a software and systems engineer based in Cape Town, South Africa, and the founder of [Hardcode Studios](https://www.hardcode-studios.com/).
+Software and systems engineer based in Cape Town, South Africa. Founder of [Hardcode Studios](https://www.hardcode-studios.com/).
 
 **Turning messy data into reliable tools people can use.**
 
-Since 2016, my work has focused on building and maintaining software that solves real operational problems: business systems, data migrations, integrations, and workflow automation.
+Since 2016, I’ve built and maintained custom software for real operational problems, including business systems, data migrations, integrations and workflow automation.
 
-## Open source
+## Open-source tools
 
 | Project | What it does |
 | --- | --- |
-| [GitZilla](https://github.com/HARDCODE-Studios/gitzilla-cli) | Windows deployment tooling that uses Git changes to drive FTP/SFTP uploads. |
-| [Cloudify](https://github.com/HARDCODE-Studios/cloudy) | An installable cloud field guide that identifies clouds from photos and stores personal observations. |
+| [GitZilla](https://github.com/HARDCODE-Studios/gitzilla-cli) | Windows CLI and desktop deployment utility for publishing Git changes over FTP/SFTP. |
+| [Cloudify](https://github.com/HARDCODE-Studios/cloudy) | Installable cloud field guide for identifying clouds from photos and recording personal observations. |
+| [Sol-Earth Dashboard](https://github.com/HARDCODE-Studios/sol-earth-dashboard) | Solar, seismic, geography and astronomical observing tools in one dashboard. |
+| [Radio Galaxy Explorer](https://github.com/HARDCODE-Studios/radio-galaxy-explorer) | Explore and compare optical and radio survey imagery. |
+| [Sky Chart](https://github.com/HARDCODE-Studios/sky-chart) | Interactive night-sky and constellation map. |
+| [World Atlas](https://github.com/HARDCODE-Studios/world-atlas) | Interactive world maps, globe and geography quizzes. |
+| [AAVSO Observer](https://github.com/HARDCODE-Studios/aavso-observer) | Variable-star observing notebook and finder charts. |
 
-## Selected work
+## Selected client work
 
 - [MYRA](https://www.hardcode-studios.com/projects/story.php?project=sandawana-spa): Spa operations software with historical data migration, appointments, inventory and payment reconciliation.
 - [First Draft Audio](https://www.hardcode-studios.com/projects/story.php?project=first-draft-audio): Internal production workflows, payment records and payslip generation.
-- [Radio Galaxy Explorer](https://www.hardcode-studios.com/sol-earth-dashboard/radio-galaxy-explorer.php): An interactive astronomy tool for comparing radio and optical survey imagery.
-- [More projects](https://www.hardcode-studios.com/projects/)
+- [More project studies](https://www.hardcode-studios.com/projects/)
 
-My primary stack is PHP, JavaScript, MySQL and REST APIs. I also work with PowerShell, data extraction and deployment automation. I'm interested in software for science and astronomy, alongside business systems.
+## Stack
+
+PHP · JavaScript · MySQL / SQL · REST APIs · PowerShell · data extraction · deployment automation
+
+I'm interested in practical research software and astronomy as well as business systems.
 
 [CV](https://www.hardcode-studios.com/cv/) · [LinkedIn](https://www.linkedin.com/in/jason-paul-mc-mahon) · [Hardcode Studios](https://www.hardcode-studios.com/)
